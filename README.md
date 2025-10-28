@@ -77,7 +77,7 @@ Cenários:
 
 ## Casos de Teste e Evidências
 - Planilha de casos e anotações: [Google Docs/Planilha](https://docs.google.com/spreadsheets/d/1XKnJJD-urSVb2MiE6hq3UOsH_x3PHtxUwbVvb6cK8Q0/edit?usp=sharing)
-- Evidências visuais: [Google Drive]()
+- Evidências visuais: [Google Drive](https://drive.google.com/drive/folders/1i9uaLLaRjTPJUvm8VBkyiZzfQjl9nXvK?usp=drive_link)
 
 ---
 
